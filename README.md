@@ -322,3 +322,9 @@ python -m unittest discover tests -v
 | **آلية المعالجة** | جدولة زمنية دورية (مثل كل ساعة أو نهاية اليوم). | معالجة فورية لكل حدث بمجرد وقوعه (Event-by-Event / Micro-batches). |
 | **التقنيات الشائعة** | Apache Spark, dbt, SQL Warehouses, Airflow. | Apache Kafka, Apache Flink, Spark Streaming. |
 | **حالات الاستخدام** | التقارير الدورية، كشوف الرواتب، التدريب الدوري للنماذج. | كشف الاحتيال المالي، مراقبة أنظمة IoT، أنظمة التوصية الحية. |
+
+## Code license and data rights
+
+The [MIT License](LICENSE) applies only to the original Python source code and tests. It does not cover any student records or datasets, checked-in sample data, databases, logs, generated exports, or third-party materials. A code license does not grant permission to use or redistribute those materials.
+
+See [Contributing and attribution](CONTRIBUTING.md) for safe fixture and contribution guidance.
