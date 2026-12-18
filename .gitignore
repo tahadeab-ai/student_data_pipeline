@@ -30,3 +30,9 @@ desktop.ini
 
 # State cache (intermediate incremental state)
 logs/pipeline_state.json
+
+# Security Wave 2: Ignore student data, logs, secrets, cache
+*.db
+*.sqlite*
+*.csv
+*.log

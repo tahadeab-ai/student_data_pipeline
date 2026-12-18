@@ -1,3 +1,9 @@
+## Quickstart (Synthetic Data & Pipeline)
+
+```bash
+python scripts/generate_synthetic_data.py && python main.py
+```
+
 # خط أنابيب تكامل وهندسة بيانات الطلاب (Student Data Integration & ETL Pipeline)
 
 [![MIT license for repository code](https://img.shields.io/badge/Code%20license-MIT-334155?style=flat-square)](LICENSE)

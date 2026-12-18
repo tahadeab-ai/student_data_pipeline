@@ -26,7 +26,10 @@ class MockAPIHandler(BaseHTTPRequestHandler):
 
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
-            self.send_header("Access-Control-Allow-Origin", "*")
+            origin = self.headers.get("Origin", "")
+            if origin.startswith(("http://localhost:", "http://127.0.0.1:")) or origin in ("http://localhost", "http://127.0.0.1"):
+                self.send_header("Access-Control-Allow-Origin", origin)
+                self.send_header("Vary", "Origin")
             self.end_headers()
             self.wfile.write(json.dumps(data).encode("utf-8"))
         elif self.path == "/health":
